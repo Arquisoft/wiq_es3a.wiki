@@ -3,4 +3,5 @@ Home
 Actas
 
 [29/01/2024](https://github.com/Arquisoft/wiq_es3a/wiki/Acta-29-01-2024)
-[05/02/2024](https://github.com/Arquisoft/wiq_es3a/wiki/Acta-29-01-2024)
+
+[05/02/2024](https://github.com/Arquisoft/wiq_es3a/wiki/Acta-05-02-2024)
