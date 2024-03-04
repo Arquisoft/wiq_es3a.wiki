@@ -9,3 +9,5 @@ Actas
 [12/02/2024](https://github.com/Arquisoft/wiq_es3a/wiki/Acta-12-02-2024)
 
 [19/02/2024](https://github.com/Arquisoft/wiq_es3a/wiki/Acta-19-02-2024)
+
+[26/02/2024](https://github.com/Arquisoft/wiq_es3a/wiki/Acta-26-02-2024)
